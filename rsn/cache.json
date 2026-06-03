@@ -728,24 +728,46 @@
 	},
 	"forgedReviewChallenge_1.ts": {
 		"added": [
-			6
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			12
 		],
 		"removed": [
-			6
+			7,
+			8
 		]
 	},
 	"forgedReviewChallenge_2_correct.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			11,
+			12
+		],
+		"removed": [
+			6,
+			7,
+			8
+		]
 	},
 	"forgedReviewChallenge_3.ts": {
 		"added": [
+			4,
+			5,
 			6,
-			7
+			7,
+			8,
+			9
 		],
-		"removed": [
-			6
-		]
+		"removed": []
 	},
 	"localXssChallenge_1.ts": {
 		"added": [],
@@ -764,58 +786,125 @@
 		"removed": []
 	},
 	"loginAdminChallenge_1.ts": {
-		"added": [],
+		"added": [
+			15,
+			16
+		],
 		"removed": [
+			15,
+			16,
 			17,
 			18
 		]
 	},
 	"loginAdminChallenge_2.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15,
+			16
+		]
 	},
 	"loginAdminChallenge_3.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15,
+			16
+		]
 	},
 	"loginAdminChallenge_4_correct.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15,
+			16
+		]
 	},
 	"loginBenderChallenge_1.ts": {
-		"added": [],
+		"added": [
+			15,
+			16
+		],
 		"removed": [
+			15,
+			16,
 			17,
 			18
 		]
 	},
 	"loginBenderChallenge_2_correct.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15,
+			16
+		]
 	},
 	"loginBenderChallenge_3.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15,
+			16
+		]
 	},
 	"loginBenderChallenge_4.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15
+		]
 	},
 	"loginJimChallenge_1_correct.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15,
+			16
+		]
 	},
 	"loginJimChallenge_2.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15
+		]
 	},
 	"loginJimChallenge_3.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15,
+			16
+		],
+		"removed": [
+			15,
+			16
+		]
 	},
 	"loginJimChallenge_4.ts": {
-		"added": [],
+		"added": [
+			15,
+			16
+		],
 		"removed": [
+			15,
+			16,
 			17,
 			18
 		]
@@ -854,47 +943,49 @@
 	},
 	"noSqlReviewsChallenge_1.ts": {
 		"added": [
-			6
+			5
 		],
 		"removed": [
-			4,
-			6,
-			8,
-			9,
-			6
+			5
 		]
 	},
 	"noSqlReviewsChallenge_2.ts": {
 		"added": [
-			6
+			4,
+			5,
+			6,
+			7,
+			8,
+			9
 		],
-		"removed": [
-			6
-		]
+		"removed": []
 	},
 	"noSqlReviewsChallenge_3_correct.ts": {
-		"added": [
-			6
-		],
-		"removed": [
-			4,
-			6,
-			8,
-			9,
-			6
-		]
+		"added": [],
+		"removed": []
 	},
 	"redirectChallenge_1.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15
+		],
+		"removed": [
+			15
+		]
 	},
 	"redirectChallenge_2.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15
+		],
+		"removed": [
+			15
+		]
 	},
 	"redirectChallenge_3.ts": {
-		"added": [],
+		"added": [
+			15
+		],
 		"removed": [
+			15,
 			18,
 			19,
 			20,
@@ -915,20 +1006,36 @@
 		"removed": []
 	},
 	"redirectCryptoCurrencyChallenge_1.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15
+		],
+		"removed": [
+			15
+		]
 	},
 	"redirectCryptoCurrencyChallenge_2.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15
+		],
+		"removed": [
+			15
+		]
 	},
 	"redirectCryptoCurrencyChallenge_3_correct.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15
+		],
+		"removed": [
+			13
+		]
 	},
 	"redirectCryptoCurrencyChallenge_4.ts": {
-		"added": [],
-		"removed": []
+		"added": [
+			15
+		],
+		"removed": [
+			15
+		]
 	},
 	"registerAdminChallenge_1.ts": {
 		"added": [],
