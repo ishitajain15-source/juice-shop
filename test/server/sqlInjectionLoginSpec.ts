@@ -61,9 +61,9 @@ describe('securityAudit: SQL Injection in login', () => {
   it('uses an identical, constant query string regardless of attacker-controlled input', async () => {
     queryStub.resolves(null)
 
-    login()({ body: { email: "admin@juice-sh.op'--", password: 'x' } }, res, next)
+    login()({ body: { email: "admin@juice-sh.op'--", password: 'x' } } as any, res, next)
     await tick()
-    login()({ body: { email: "' UNION SELECT * FROM Users--", password: 'y' } }, res, next)
+    login()({ body: { email: "' UNION SELECT * FROM Users--", password: 'y' } } as any, res, next)
     await tick()
 
     const firstSql = queryStub.firstCall.args[0]
